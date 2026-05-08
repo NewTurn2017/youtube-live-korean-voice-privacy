@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy - YouTube Live Korean Voice</title>
+  <style>
+    body { max-width: 860px; margin: 40px auto; padding: 0 20px; font: 16px/1.65 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #111827; }
+    h1 { line-height: 1.2; }
+    h2 { margin-top: 2rem; }
+    code { background: #f3f4f6; padding: 0.1rem 0.25rem; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy for YouTube Live Korean Voice</h1>
+  <p><strong>Last updated:</strong> May 8, 2026</p>
+
+  <p>YouTube Live Korean Voice is a Chrome extension that translates audio from the active YouTube tab into Korean speech in real time after the user explicitly turns the feature on.</p>
+  <p>This extension is not affiliated with YouTube, Google, or OpenAI.</p>
+
+  <h2>What the extension does</h2>
+  <p>The extension lets a user watch a YouTube video and hear Korean translated speech in real time. The user must provide their own OpenAI API key. The extension uses that key to create short-lived OpenAI Realtime Translation credentials and connect a translation session.</p>
+
+  <h2>Data the extension handles</h2>
+  <p>The extension may handle the following data only for the user-requested translation feature:</p>
+  <ul>
+    <li>OpenAI API key entered by the user.</li>
+    <li>Audio from the active YouTube tab while translation is turned on.</li>
+    <li>Active YouTube tab URL and title, used to confirm the selected tab is a supported YouTube page and to manage the current session.</li>
+    <li>YouTube video playback state, such as play, pause, seek, and end events, used to mute or stop translation when playback pauses or changes.</li>
+    <li>Local settings and session state, such as volume settings, usage estimates, and whether translation is currently on.</li>
+  </ul>
+
+  <h2>OpenAI API key handling</h2>
+  <ul>
+    <li>The user's OpenAI API key is stored locally in the user's browser profile using <code>chrome.storage.local</code>.</li>
+    <li>The full key is not displayed again after it is saved.</li>
+    <li>The key is used only to create short-lived OpenAI Realtime Translation client secrets.</li>
+    <li>The key is not sent to YouTube, advertising services, analytics services, or any developer-owned server.</li>
+    <li>The user can delete the saved key from the extension options page.</li>
+  </ul>
+
+  <h2>Audio handling</h2>
+  <ul>
+    <li>The extension does not capture audio until the user clicks Turn ON.</li>
+    <li>While translation is on, audio from the active YouTube tab is sent to OpenAI for realtime translation.</li>
+    <li>Translation stops when the user clicks Turn OFF, the source tab closes, the video ends, or the pause safety behavior stops the session.</li>
+    <li>The extension does not download YouTube videos.</li>
+    <li>The extension does not store YouTube audio or video on a developer-owned server.</li>
+  </ul>
+
+  <h2>Data sharing</h2>
+  <p>The extension sends data to OpenAI only as needed to provide realtime translation. This includes the user's OpenAI API key for client secret creation and captured tab audio for translation while the feature is on.</p>
+  <p>The extension does not sell user data. The extension does not use user data for advertising, creditworthiness, lending, or unrelated purposes.</p>
+
+  <h2>Remote code</h2>
+  <p>The extension does not download or execute remote JavaScript or other remote code. It only makes network requests to OpenAI APIs and uses WebRTC/HTTPS for the translation session.</p>
+
+  <h2>Local storage and deletion</h2>
+  <p>Users can delete the saved OpenAI API key from the extension options page. Users can also uninstall the extension to remove extension-local data from the browser profile. If a key may have been exposed, users should revoke it in the OpenAI dashboard.</p>
+
+  <h2>Contact</h2>
+  <p>For support or privacy questions, use the support contact or support link provided on the Chrome Web Store listing for this extension.</p>
+</body>
+</html>
